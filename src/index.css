@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    @apply bg-subtle text-ink font-sans text-body;
+  }
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #e5e7eb transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: #e5e7eb;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .input {
+    @apply h-9 w-full rounded border border-line bg-white px-3 text-body text-ink placeholder:text-muted focus:border-primary focus:outline-none focus:ring-0 disabled:bg-subtle disabled:text-muted;
+  }
+  .label {
+    @apply mb-1 block text-label font-medium text-ink;
+  }
+  .card {
+    @apply rounded border border-line bg-white;
+  }
+  .link {
+    @apply text-primary hover:underline;
+  }
+}
